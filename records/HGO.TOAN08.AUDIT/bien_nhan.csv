@@ -1,0 +1,108 @@
+ma,nguon,ket_luan,phep_kiem,ket_qua
+C01-1,03.KEY+02.PHIEU cum01,P thu gon = 3x2y+2xy2,khai trien/tinh lai,KHOP
+C01-2,03.KEY+02.PHIEU cum01,"P(2,-1) = -8",tinh lai = -8,KHOP
+C01-3,03.KEY+02.PHIEU cum01,2xy(x-3y)=2x2y-6xy2,khai trien/tinh lai,KHOP
+C01-4,03.KEY+02.PHIEU cum01,(x+2y)(x-y)=x2+xy-2y2,khai trien/tinh lai,KHOP
+C01-5,03.KEY+02.PHIEU cum01,(6x3y-3x2y2):3x2y=2x-y,khai trien/tinh lai,KHOP
+C02-1,03.KEY+02.PHIEU cum02,(2a-3b)^2=4a2-12ab+9b2,khai trien/tinh lai,KHOP
+C02-2,03.KEY+02.PHIEU cum02,9m2-4n2=(3m-2n)(3m+2n),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+C02-3,03.KEY+02.PHIEU cum02,t3+3t2+3t+1=(t+1)^3,khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+C02-4,03.KEY+02.PHIEU cum02,(a+b)^3,khai trien/tinh lai,KHOP
+C02-5,03.KEY+02.PHIEU cum02,(a-b)^3,khai trien/tinh lai,KHOP
+C02-6,03.KEY+02.PHIEU cum02,m3-8=(m-2)(m2+2m+4),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+C02-7,03.KEY+02.PHIEU cum02,p3+27=(p+3)(p2-3p+9),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+C02-8,03.KEY+02.PHIEU cum02,x2+2x+1-y2=(x+1-y)(x+1+y),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+P-V1,PILOT.CH1 v0.3,bac -2/3x3y2 = 5,tinh lai = 5,KHOP
+P-V2,PILOT.CH1 v0.3,P(2)=13 voi P=2x2+3x-1,tinh lai = 13,KHOP
+P-V3,PILOT.CH1 v0.3,2x2+3x-x2+1=x2+3x+1,khai trien/tinh lai,KHOP
+P-V4,PILOT.CH1 v0.3,(2x2+x)-(x2-3x)=x2+4x,khai trien/tinh lai,KHOP
+P-V5,PILOT.CH1 v0.3,(x+2)(x-3)=x2-x-6,khai trien/tinh lai,KHOP
+P-V6,PILOT.CH1 v0.3,(6x2y-3xy):3xy=2x-1,khai trien/tinh lai,KHOP
+P-B1,PILOT.CH1 v0.3,4x2y-7x2y+2xy2=-3x2y+2xy2,khai trien/tinh lai,KHOP
+P-B2,PILOT.CH1 v0.3,P(-1)=6,tinh lai = 6,KHOP
+P-B3,PILOT.CH1 v0.3,(3x2-2x+1)-(x2+x-2)=2x2-3x+3,khai trien/tinh lai,KHOP
+P-B4,PILOT.CH1 v0.3,(x-2)(x+4)=x2+2x-8,khai trien/tinh lai,KHOP
+P-B5,PILOT.CH1 v0.3,(8x2y+4xy2):4xy=2x+y,khai trien/tinh lai,KHOP
+P-B6,PILOT.CH1 v0.3,S(2)=10,tinh lai = 10,KHOP
+P-B7,PILOT.CH1 v0.3,bac 5x2y3=5,tinh lai = 5,KHOP
+P-B8a,PILOT.CH1 v0.3,Q=2x2y+5,khai trien/tinh lai,KHOP
+P-B8b,PILOT.CH1 v0.3,bac Q=3,tinh lai = 3,KHOP
+BU-II1,HK1.BU v0.1 bai bu Ch II,6x2y-9xy2=3xy(2x-3y),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+BU-II2,HK1.BU v0.1 bai bu Ch II,x(y-2)+3(y-2)=(y-2)(x+3),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+BU-II3,HK1.BU v0.1 bai bu Ch II,101^2=10201,tinh lai = 10201,KHOP
+BU-II4,HK1.BU v0.1 bai bu Ch II,49*51=2499,tinh lai = 2499,KHOP
+BU-II5,HK1.BU v0.1 bai bu Ch II,x2-4x=0 -> x=0 hoac 4,"sympy solve = [0, 4]",KHOP
+GK-1a,HK1.BU de giua ky,A=3x2y-1,khai trien/tinh lai,KHOP
+GK-1a2,HK1.BU de giua ky,bac A=3,tinh lai = 3,KHOP
+GK-1b,HK1.BU de giua ky,A(1;2)=5,tinh lai = 5,KHOP
+GK-2a,HK1.BU de giua ky,M+N=3xy-2,khai trien/tinh lai,KHOP
+GK-2b,HK1.BU de giua ky,M-N=2x2+xy-4,khai trien/tinh lai,KHOP
+GK-3a,HK1.BU de giua ky,(2x-1)(x+3)=2x2+5x-3,khai trien/tinh lai,KHOP
+GK-3b,HK1.BU de giua ky,(12x3y2-6x2y):3x2y=4xy-2,khai trien/tinh lai,KHOP
+GK-4a,HK1.BU de giua ky,5x2-10x=5x(x-2),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+GK-4b,HK1.BU de giua ky,4x2-25=(2x-5)(2x+5),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+GK-4c,HK1.BU de giua ky,x2-6x+9-y2=(x-3-y)(x-3+y),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+GK-5,HK1.BU de giua ky,(x+1)^2-(x-1)^2=4x,khai trien/tinh lai,KHOP
+GK-diem,HK1.BU de giua ky,tong diem = 10,tinh lai = 10,KHOP
+CK-1a,HK1.BU de cuoi ky (phan dai so),(x+2)^3=x3+6x2+12x+8,khai trien/tinh lai,KHOP
+CK-1b,HK1.BU de cuoi ky (phan dai so),x3-27=(x-3)(x2+3x+9),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),KHOP
+CK-2,HK1.BU de cuoi ky (phan dai so),(x+3)(x-3)-(x-2)^2=4x-13,khai trien/tinh lai,KHOP
+CK-diem,HK1.BU de cuoi ky (phan dai so),tong diem = 10,tinh lai = 10,KHOP
+BU-III1,HK1.BU hinh hoc + thong ke (so lieu),goc A=B=115 khi D=C=65,tinh lai = 115,KHOP
+BU-III5,HK1.BU hinh hoc + thong ke (so lieu),OB=AC/2=5,tinh lai = 5,KHOP
+BU-IV1,HK1.BU hinh hoc + thong ke (so lieu),MN=BC/2=6,tinh lai = 6,KHOP
+BU-IV2,HK1.BU hinh hoc + thong ke (so lieu),chu vi MNP=20,tinh lai = 20,KHOP
+BU-IV3,HK1.BU hinh hoc + thong ke (so lieu),AD/DB=AE/EC=2/3,tinh lai = 1,KHOP
+BU-IV4,HK1.BU hinh hoc + thong ke (so lieu),"BD=3 (BD/DC=6/8, BC=7)",tinh lai = 3,KHOP
+BU-V2-1,HK1.BU hinh hoc + thong ke (so lieu),16/40 -> 144 do,tinh lai = 144,KHOP
+BU-V2-2,HK1.BU hinh hoc + thong ke (so lieu),10/40 -> 90 do,tinh lai = 90,KHOP
+BU-V2-3,HK1.BU hinh hoc + thong ke (so lieu),8/40 -> 72 do,tinh lai = 72,KHOP
+BU-V2-4,HK1.BU hinh hoc + thong ke (so lieu),6/40 -> 54 do,tinh lai = 54,KHOP
+BU-V3a,HK1.BU hinh hoc + thong ke (so lieu),cao nhat ngay 4,tinh lai = 4,KHOP
+BU-V3b,HK1.BU hinh hoc + thong ke (so lieu),tang nhieu nhat ngay3->4 (+3),tinh lai = 3,KHOP
+BU-V3c,HK1.BU hinh hoc + thong ke (so lieu),trung binh 26,tinh lai = 26,KHOP
+BU-V4,HK1.BU hinh hoc + thong ke (so lieu),tong 105%,tinh lai = 105,KHOP
+CK-4a,HK1.BU hinh hoc + thong ke (so lieu),MN=14/2=7,tinh lai = 7,KHOP
+CK-4b,HK1.BU hinh hoc + thong ke (so lieu),AE=3*12/9=4,tinh lai = 4,KHOP
+CK-4c,HK1.BU hinh hoc + thong ke (so lieu),BI=14*9/21=6,tinh lai = 6,KHOP
+CK-5c-1,HK1.BU hinh hoc + thong ke (so lieu),10/50 -> 72 do,tinh lai = 72,KHOP
+CK-5c-2,HK1.BU hinh hoc + thong ke (so lieu),20/50 -> 144 do,tinh lai = 144,KHOP
+CK-5c-3,HK1.BU hinh hoc + thong ke (so lieu),15/50 -> 108 do,tinh lai = 108,KHOP
+CK-5c-4,HK1.BU hinh hoc + thong ke (so lieu),5/50 -> 36 do,tinh lai = 36,KHOP
+CK-diem-con,HK1.BU hinh hoc + thong ke (so lieu),"diem con cau 3,4,5 = 2;2.5;2.5",tinh lai = 7,KHOP
+CK-3a,Vong sua 1 (bo sung bien nhan thieu),OA=AC/2=5,tinh lai = 5,KHOP
+BU-IV4b,Vong sua 1 (bo sung bien nhan thieu),DC=7*8/14=4,tinh lai = 4,KHOP
+CK-4c2,Vong sua 1 (bo sung bien nhan thieu),IC=14*12/21=8,tinh lai = 8,KHOP
+BU-V2p-1,Vong sua 1 (bo sung bien nhan thieu),16/40=40%,tinh lai = 40,KHOP
+BU-V2p-2,Vong sua 1 (bo sung bien nhan thieu),10/40=25%,tinh lai = 25,KHOP
+BU-V2p-3,Vong sua 1 (bo sung bien nhan thieu),8/40=20%,tinh lai = 20,KHOP
+BU-V2p-4,Vong sua 1 (bo sung bien nhan thieu),6/40=15%,tinh lai = 15,KHOP
+BU-V2sum,Vong sua 1 (bo sung bien nhan thieu),tong goc 360,tinh lai = 360,KHOP
+CK-5b-1,Vong sua 1 (bo sung bien nhan thieu),10/50=20%,tinh lai = 20,KHOP
+CK-5b-2,Vong sua 1 (bo sung bien nhan thieu),20/50=40%,tinh lai = 40,KHOP
+CK-5b-3,Vong sua 1 (bo sung bien nhan thieu),15/50=30%,tinh lai = 30,KHOP
+CK-5b-4,Vong sua 1 (bo sung bien nhan thieu),5/50=10%,tinh lai = 10,KHOP
+P-3A1,Vong sua 1 (bo sung bien nhan thieu),3x2y+(-5x2y)=-2x2y,khai trien/tinh lai,KHOP
+P-3A1b,Vong sua 1 (bo sung bien nhan thieu),he so -2/3x3y2 = -2/3,tinh lai = -2/3,KHOP
+P-B6b,Vong sua 1 (bo sung bien nhan thieu),S=x(x+3)=x2+3x,khai trien/tinh lai,KHOP
+P-B7b,Vong sua 1 (bo sung bien nhan thieu),he so 5x2y3 = 5,tinh lai = 5,KHOP
+GK-1-con,Vong sua 1 (bo sung bien nhan thieu),diem cau nho GK-1 = 2,tinh lai = 2,KHOP
+GK-2-con,Vong sua 1 (bo sung bien nhan thieu),diem cau nho GK-2 = 2,tinh lai = 2,KHOP
+GK-3-con,Vong sua 1 (bo sung bien nhan thieu),diem cau nho GK-3 = 2,tinh lai = 2,KHOP
+GK-4-con,Vong sua 1 (bo sung bien nhan thieu),diem cau nho GK-4 = 3,tinh lai = 3,KHOP
+CK-1-con,Vong sua 1 (bo sung bien nhan thieu),diem cau nho CK-1 = 3/2,tinh lai = 3/2,KHOP
+CK-3-con,Vong sua 1 (bo sung bien nhan thieu),diem cau nho CK-3 = 2,tinh lai = 2,KHOP
+CK-4-con,Vong sua 1 (bo sung bien nhan thieu),diem cau nho CK-4 = 5/2,tinh lai = 5/2,KHOP
+CK-5-con,Vong sua 1 (bo sung bien nhan thieu),diem cau nho CK-5 = 5/2,tinh lai = 5/2,KHOP
+BU-IV3b,Vong sua 1 (bo sung bien nhan thieu),AD/DB=2/3 va AE/EC=4/6=2/3,AD/DB=2/3 ; AE/EC=2/3,KHOP
+CK4new-a,DE XUAT cau 4 thay the de cuoi HK I (CHUA ghi Drive),"AB=6,AC=9,BC=10: MN=BC/2=5",tinh lai = 5,KHOP
+CK4new-b,DE XUAT cau 4 thay the de cuoi HK I (CHUA ghi Drive),"AD=2, DE//BC: AE=2*9/6=3",tinh lai = 3,KHOP
+CK4new-c1,DE XUAT cau 4 thay the de cuoi HK I (CHUA ghi Drive),phan giac AI: BI=10*6/15=4,tinh lai = 4,KHOP
+CK4new-c2,DE XUAT cau 4 thay the de cuoi HK I (CHUA ghi Drive),IC=10*9/15=6,tinh lai = 6,KHOP
+CK4new-tg,DE XUAT cau 4 thay the de cuoi HK I (CHUA ghi Drive),"ton tai tam giac 6+9>10, 6+10>9, 9+10>6",tinh lai = 1,KHOP
+CK4new-khongtrung09,DE XUAT cau 4 thay the de cuoi HK I (CHUA ghi Drive),"khac so lieu phieu 09 (9,12,14)",tinh lai = 1,KHOP
+CK4new-khongtrungIV4,DE XUAT cau 4 thay the de cuoi HK I (CHUA ghi Drive),"khac bai bu IV.4 (6,8,7)",tinh lai = 1,KHOP
+GK-5-con,Vong sua 2,diem cau 5 de giua = 1 (mot y),tinh lai = 1,KHOP
+CK-2-con,Vong sua 2,"diem cau 2 de cuoi = 1,5 (mot y)",tinh lai = 3/2,KHOP
+TEST-PHAN-VI-DU,tu kiem thuoc,x3-x=x(x2-1),khai trien nguoc + tung nhan tu da viet bat kha quy tren Q (factor_list),CHUA_TRIET_DE: x**2 - 1
+# {'KHOP': 105, 'CHUA_TRIET_DE: x**2 - 1': 1} tong 106 | sympy 1.14.0
