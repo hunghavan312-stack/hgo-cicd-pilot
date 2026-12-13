@@ -1,6 +1,6 @@
 ma,nguon,ket_luan,phep_kiem,ket_qua
 PTD-1,PTD.01 v0.2.1,(3x2-1)/(x+2): DKXD x!=-2,nghiem cac mau/so chia = [-2],KHOP
-PTD-2,PTD.01 v0.2.1,x+2 khac da thuc 0 du bang 0 tai x=-2,x+2 != 0 dong nhat; (x+2)(-2)=0,KHOP
+PTD-2 (hinh thuc),PTD.01 v0.2.1,x+2 khac da thuc 0 du bang 0 tai x=-2,x+2 != 0 dong nhat; (x+2)(-2)=0,KHOP
 PTD-3,PTD.01 v0.2.1,x/1 = x(x-1)/(x-1) tren x!=1,cancel(a-b)=0,KHOP
 PTD-3b,PTD.01 v0.2.1,x(x-1)/(x-1) khong xac dinh tai x=1,nghiem cac mau/so chia = [1],KHOP
 PTD-4,PTD.01 v0.2.1,2x2-8 = 2(x-2)(x+2),cancel(a-b)=0,KHOP
@@ -8,8 +8,9 @@ PTD-4b,PTD.01 v0.2.1,2(x-2)(x+2) da trien de tren Q,factor_list,KHOP
 PTD-5,PTD.01 v0.2.1,(2x2-8)/(x-2) = 2x+4,cancel(a-b)=0,KHOP
 PTD-5b,PTD.01 v0.2.1,DK ban dau x!=2,nghiem cac mau/so chia = [2],KHOP
 PTD-6,PTD.01 v0.2.1,"2x+4 tai x=2 bang 8, phan thuc goc khong xac dinh",(2x+4)(2)=8; mau(2)=0,KHOP
-PTD-7,PTD.01 v0.2.1,3 chang x 5 phut = 15 phut,3*5,KHOP
-PTD-8,PTD.01 v0.2.1,(2x2-8)/(x-2) = 2 lan vi du 1 SGK KNTT tap hai tr13,can trang SGK goc,KHONG_KIEM_DUOC
+PTD-8a,PTD.01 v0.2.1,(2x2-8)/(x-2) = 2*(x2-4)/(x-2),cancel(a-b)=0,KHOP
+PTD-8b,PTD.01 v0.2.1,(x2-4)/(x-2) la Vi du 1 trang 13 SGK KNTT tap hai,can trang SGK goc (trang 13 nam ngoai khoang ung vien tr4-8),KHONG_KIEM_DUOC
+PTD-9,PTD.01 v0.2.1,ngay hieu chinh 02/11 vs nhat ky v0.2.1 09/11,doi chieu trong tai lieu,"LECH_NHE (ghi chu, khong phai loi toan)"
 C03-A1,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),DK u!=-3/2,nghiem cac mau/so chia = [-3/2],KHOP
 C03-A2,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),rut gon 2u-3,cancel(a-b)=0,KHOP
 C03-A3,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),P(2)=1,(2u-3)(2),KHOP
@@ -25,7 +26,9 @@ C03-B4,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),[(u2-1)/(u+2)]:[(u-1)/(u+2)]=u+1,can
 C03-B4d,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),B4 DK u!=-2 (mau) va u!=1 (so chia khac 0),"nghiem cac mau/so chia = [-2, 1]",KHOP
 C03-B4e,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),"B4 cho phep u=-1 (so bi chia 0, so chia -2)",tai u=-1,KHOP
 C03-C,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),2/(u+1)-[1/(u+1)-3/(u+1)]+1/(u+1)=5/(u+1),cancel(a-b)=0,KHOP
+C03-Cd,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),C DK u!=-1,nghiem cac mau/so chia = [-1],KHOP
 C03-C2,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),(2-1+3+1)=5,tinh,KHOP
 C03-diem,02.PHIEU + 03.KEY cum 03 (ban 1.1.1),A 4 + B 4 + C 2 = 10,cong,KHOP
 TEST-PV-MIEN,tu kiem thuoc,dap an sai co y: B4 chi ghi u!=-2,"nghiem cac mau/so chia = [-2, 1]",THUOC_BAT_DUOC (LECH dung y)
-# {'KHOP': 27, 'KHONG_KIEM_DUOC': 1, 'THUOC_BAT_DUOC (LECH dung y)': 1} tong 29 | sympy 1.14.0
+TEST-PV-MIEN-THUA,tu kiem thuoc,dap an sai co y: B3 ghi thua u!=1,nghiem cac mau/so chia = [-1],THUOC_BAT_DUOC (LECH dung y)
+# {'KHOP': 28, 'KHONG_KIEM_DUOC': 1, 'LECH_NHE (ghi chu, khong phai loi toan)': 1, 'THUOC_BAT_DUOC (LECH dung y)': 2} tong 32 | sympy 1.14.0

@@ -40,3 +40,8 @@ python -I audit.py > bien_nhan.csv
 python -I ptd_audit.py > bien_nhan_ptd.csv
 
 Thư mục này là hồ sơ lưu vết C4 của HGO.B026.PIPE.01. Merge PR = Hưng duyệt khoá phiên bản; không sửa sau khi merge, chỉ thêm bản mới.
+
+## Kiểm duyệt PTD (REVIEW.01, agent riêng): ĐẠT CÓ ĐIỀU KIỆN → vòng sửa 1 đã làm
+- Thêm biên nhận điều kiện câu C; tách PTD-8 (phần đại số KHỚP / phần trang SGK KHÔNG KIỂM ĐƯỢC); thêm phản ví dụ "ghi thừa điều kiện"; bỏ PTD-7, hạ PTD-2 thành hình thức.
+- Lỗi tài liệu: ngày hiệu chỉnh 02/11 ở đầu tệp lệch nhật ký v0.2.1 (09/11). Không có lỗi toán.
+- Tự bắt PTD: 3/7. Vòng sửa 1 chưa qua kiểm lại.
